@@ -49,6 +49,7 @@ const mailer = E.SMTP_HOST && E.SMTP_USER && E.SMTP_PASS
       }
     })
   : null;
+  async function mail(to, subject, text) {
   if (!mailer) return console.log(`[mail disabled] to=${to} subject=${subject}\n${text}\n`);
   try { await mailer.sendMail({ from: E.MAIL_FROM || S().email, to, subject, text }); } catch (e) { console.error("mail error", e.message); }
 }
