@@ -1,0 +1,310 @@
+[
+ {
+  "category": "Starters",
+  "name": "Truffle & Mozzarella Arancini",
+  "price": 16.5,
+  "description": "",
+  "sort": 0
+ },
+ {
+  "category": "Starters",
+  "name": "Classic Arancini (Tomato)",
+  "price": 16.5,
+  "description": "",
+  "sort": 1
+ },
+ {
+  "category": "Starters",
+  "name": "Wagyu Beef Bolognese Arancini",
+  "price": 16.5,
+  "description": "",
+  "sort": 2
+ },
+ {
+  "category": "Starters",
+  "name": "Bruschetta Classica",
+  "price": 14.5,
+  "description": "",
+  "sort": 3
+ },
+ {
+  "category": "Starters",
+  "name": "Garlic Bread (2 Slices)",
+  "price": 7.5,
+  "description": "",
+  "sort": 4
+ },
+ {
+  "category": "Starters",
+  "name": "Italian Dipping Bread (2 Slices)",
+  "price": 3.5,
+  "description": "",
+  "sort": 5
+ },
+ {
+  "category": "Starters",
+  "name": "Marinated Olives",
+  "price": 12.5,
+  "description": "",
+  "sort": 6
+ },
+ {
+  "category": "Starters",
+  "name": "Insalata Caprese",
+  "price": 18.5,
+  "description": "",
+  "sort": 7
+ },
+ {
+  "category": "Starters",
+  "name": "Truffle Salted Fries",
+  "price": 12.5,
+  "description": "",
+  "sort": 8
+ },
+ {
+  "category": "Starters",
+  "name": "Sweet Potato Fries",
+  "price": 12.5,
+  "description": "",
+  "sort": 9
+ },
+ {
+  "category": "Starters",
+  "name": "Rocket & Parmesan Salad",
+  "price": 15.5,
+  "description": "",
+  "sort": 10
+ },
+ {
+  "category": "Starters",
+  "name": "Calamari Fritti",
+  "price": 21.5,
+  "description": "",
+  "sort": 11
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Amora Creamy Mushroom & Truffle Gnocchi",
+  "price": 28.5,
+  "description": "",
+  "sort": 12
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Slow-Cooked Beef Bolognese Gnocchi",
+  "price": 28.5,
+  "description": "",
+  "sort": 13
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Gnocchi alla Carbonara",
+  "price": 29.5,
+  "description": "",
+  "sort": 14
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Gnocchi alla Puttanesca",
+  "price": 28.5,
+  "description": "",
+  "sort": 15
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Classic Tomato & Basil Gnocchi",
+  "price": 27.5,
+  "description": "",
+  "sort": 16
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Gnocchi with Slow-Cooked Lamb Shank",
+  "price": 38.5,
+  "description": "",
+  "sort": 17
+ },
+ {
+  "category": "Gnocchi",
+  "name": "Gnocchi with Garlic Butter Prawns",
+  "price": 34.5,
+  "description": "",
+  "sort": 18
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti with Creamy Truffle Mushroom",
+  "price": 28.5,
+  "description": "",
+  "sort": 19
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti with Slow-Cooked Beef Bolognese Sauce",
+  "price": 28.5,
+  "description": "",
+  "sort": 20
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti alla Carbonara",
+  "price": 29.5,
+  "description": "",
+  "sort": 21
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti alla Puttanesca",
+  "price": 28.5,
+  "description": "",
+  "sort": 22
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti alla Napolitana",
+  "price": 27.5,
+  "description": "",
+  "sort": 23
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti with Garlic Butter Prawns",
+  "price": 34.5,
+  "description": "",
+  "sort": 24
+ },
+ {
+  "category": "Spaghetti",
+  "name": "Spaghetti Marinara",
+  "price": 36.5,
+  "description": "",
+  "sort": 25
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Rigatoni with Truffle Mushroom Cream",
+  "price": 28.5,
+  "description": "",
+  "sort": 26
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Rigatoni with Slow-Cooked Beef Bolognese Sauce",
+  "price": 28.5,
+  "description": "",
+  "sort": 27
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Rigatoni alla Carbonara",
+  "price": 29.5,
+  "description": "",
+  "sort": 28
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Rigatoni alla Puttanesca",
+  "price": 28.5,
+  "description": "",
+  "sort": 29
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Rigatoni with Garlic Butter Prawns",
+  "price": 34.5,
+  "description": "",
+  "sort": 30
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Linguini Marinara",
+  "price": 36.5,
+  "description": "",
+  "sort": 31
+ },
+ {
+  "category": "Rigatoni & Linguine",
+  "name": "Linguine with Garlic Butter Prawns",
+  "price": 34.5,
+  "description": "",
+  "sort": 32
+ },
+ {
+  "category": "Pappardelle & Ravioli",
+  "name": "Creamy Mushroom & Truffle Pappardelle",
+  "price": 28.5,
+  "description": "",
+  "sort": 33
+ },
+ {
+  "category": "Pappardelle & Ravioli",
+  "name": "Beef Bolognese Pappardelle",
+  "price": 28.5,
+  "description": "",
+  "sort": 34
+ },
+ {
+  "category": "Pappardelle & Ravioli",
+  "name": "Puttanesca Pappardelle",
+  "price": 28.5,
+  "description": "",
+  "sort": 35
+ },
+ {
+  "category": "Pappardelle & Ravioli",
+  "name": "Creamy alla Carbonara Pappardelle",
+  "price": 30.5,
+  "description": "",
+  "sort": 36
+ },
+ {
+  "category": "Pappardelle & Ravioli",
+  "name": "Spinach & Three Cheese Ravioli Aurora",
+  "price": 32.5,
+  "description": "",
+  "sort": 37
+ },
+ {
+  "category": "Pappardelle & Ravioli",
+  "name": "Spinach & Three Cheese Ravioli al Tartufo",
+  "price": 32.5,
+  "description": "",
+  "sort": 38
+ },
+ {
+  "category": "Dolci Italiani",
+  "name": "Tiramisù Classico",
+  "price": 14.5,
+  "description": "",
+  "sort": 39
+ },
+ {
+  "category": "Dolci Italiani",
+  "name": "Vanilla Bean Panna Cotta",
+  "price": 10.5,
+  "description": "Passione / Frutti Rossi / Limone",
+  "sort": 40
+ },
+ {
+  "category": "Dolci Italiani",
+  "name": "Torta al Limoncello",
+  "price": 8.5,
+  "description": "",
+  "sort": 41
+ },
+ {
+  "category": "Dolci Italiani",
+  "name": "Cannolo Siciliano alla Ricotta / Chocolate",
+  "price": 9.5,
+  "description": "",
+  "sort": 42
+ },
+ {
+  "category": "Dolci Italiani",
+  "name": "Ice Cream",
+  "price": 10.5,
+  "description": "",
+  "sort": 43
+ }
+]
