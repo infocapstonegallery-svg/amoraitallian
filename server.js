@@ -1,7 +1,8 @@
 "use strict";
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const express = require("express"), helmet = require("helmet"), rateLimit = require("express-rate-limit");
-const Database = require("better-sqlite3"), nodemailer = require("nodemailer");
+const { DatabaseSync: Database } = require("node:sqlite");
+const nodemailer = require("nodemailer");
 try { for (const l of fs.readFileSync(".env", "utf8").split("\n")) { const m = l.match(/^\s*([A-Z_]+)=(.*)$/); if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^"|"$/g, ""); } } catch {}
 const E = process.env, PORT = E.PORT || 3000, SITE = (E.SITE_URL || "http://localhost:" + PORT).replace(/\/$/, "");
 if (!E.ADMIN_PASSWORD || !E.SESSION_SECRET) console.warn("Set ADMIN_PASSWORD and SESSION_SECRET in .env (admin login is disabled until then).");
@@ -18,8 +19,21 @@ const defaults = { name: "Amora Italian Kitchen & Bar", phone: "0430 040 954", e
 for (const [k, v] of Object.entries(defaults)) db.prepare("INSERT OR IGNORE INTO settings VALUES(?,?)").run(k, v);
 if (!db.prepare("SELECT COUNT(*) n FROM menu").get().n) {
   const ins = db.prepare("INSERT INTO menu(category,name,price,description,sort) VALUES(?,?,?,?,?)");
-  db.transaction(() => JSON.parse(fs.readFileSync("data/menu.json", "utf8")).forEach(i => ins.run(i.category, i.name, i.price, i.description, i.sort)))();
-}
+db.exec("BEGIN");
+try {
+  JSON.parse(fs.readFileSync("data/menu.json", "utf8"))
+    .forEach(i => ins.run(
+      i.category,
+      i.name,
+      i.price,
+      i.description,
+      i.sort
+    ));
+  db.exec("COMMIT");
+} catch (error) {
+  db.exec("ROLLBACK");
+  throw error;
+}}
 const S = () => Object.fromEntries(db.prepare("SELECT * FROM settings").all().map(r => [r.key, r.value]));
 
 // ---------- helpers ----------
