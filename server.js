@@ -38,8 +38,17 @@ const S = () => Object.fromEntries(db.prepare("SELECT * FROM settings").all().ma
 
 // ---------- helpers ----------
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const mailer = E.SMTP_HOST ? nodemailer.createTransport({ host: E.SMTP_HOST, port: +E.SMTP_PORT || 587, auth: E.SMTP_USER ? { user: E.SMTP_USER, pass: E.SMTP_PASS } : undefined }) : null;
-async function mail(to, subject, text) {
+const mailer = E.SMTP_HOST && E.SMTP_USER && E.SMTP_PASS
+  ? nodemailer.createTransport({
+      host: E.SMTP_HOST,
+      port: Number(E.SMTP_PORT) || 465,
+      secure: Number(E.SMTP_PORT || 465) === 465,
+      auth: {
+        user: E.SMTP_USER,
+        pass: E.SMTP_PASS
+      }
+    })
+  : null;
   if (!mailer) return console.log(`[mail disabled] to=${to} subject=${subject}\n${text}\n`);
   try { await mailer.sendMail({ from: E.MAIL_FROM || S().email, to, subject, text }); } catch (e) { console.error("mail error", e.message); }
 }
